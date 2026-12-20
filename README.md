@@ -138,19 +138,13 @@ Example request:
 Add your application screenshots in the `screenshots/` folder.
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### SMS Analysis
 ![Analysis](screenshots/analysis.png)
 
 ### Prediction History
 ![History](screenshots/history.png)
-
-### FastAPI Documentation
-![FastAPI](screenshots/api.png)
-
-### Docker Containers
-![Docker](screenshots/docker.png)
 
 ## Machine Learning
 
